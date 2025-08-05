@@ -1,0 +1,96 @@
+body{
+
+    background-color: chocolate;
+    margin: 0;
+    padding: 0;
+}
+
+.topheader ul li{
+
+    
+    border: 2px solid black;
+    list-style-type: none;
+    padding: 10px ;
+    margin: 2vw;
+    display: inline-block;
+    background-color:burlywood;
+    color:brown
+
+
+}
+
+.topheader{
+
+    background-color: antiquewhite;
+    margin: 0;
+    padding: 0;
+}
+
+.leftheader{
+
+    padding: 0;
+    margin: 0;
+    width: 20vw;
+    height: 70vh ;
+    display: inline-block;
+    background-color: hwb(34 40% 1%);
+
+}
+
+.center1{
+    
+    padding: 0;
+    margin: 0;
+    background-color: rgb(212, 147, 62);
+    height: 70vh;
+    width: 59vw;
+    display: inline-block;
+
+}
+
+.center2{
+    
+    background-color: rgb(245, 211, 148);
+    height: 35vh;
+    width: 79vw;
+
+
+}
+
+.rightheader{
+
+    padding: 0;
+    margin: 0;
+    width: 20vw;
+    display: inline-block;
+    height: 70vh ;
+    background-color: antiquewhite;
+}
+
+.foot{
+
+    padding: 0;
+    margin: 0;
+    background-color: rgb(241, 137, 0);
+    height: 9vh;
+
+}
+
+@media screen and (max-width: 400px){
+
+    .leftheader, .rightheader{
+
+        width: 100vw;
+        height: 10vh;
+        display: block;
+
+    }
+
+    .center1, .center2{
+
+        width: 100vw;
+        display: block;
+
+    }
+
+}
